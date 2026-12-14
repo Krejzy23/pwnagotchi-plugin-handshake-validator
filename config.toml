@@ -1,0 +1,3 @@
+main.plugins.handshake-validator.enabled = true
+# main.plugins.handshake-validator.tool_path = "hcxpcapngtool"
+# main.plugins.handshake-validator.timeout_seconds = 10
